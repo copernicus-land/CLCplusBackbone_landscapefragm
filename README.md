@@ -20,4 +20,6 @@ Jupyter notebook exploring landscape fragmentation and land-use pressures around
 
 Open `landscape_fragmentation_with_CLCplusBB.ipynb` and run the cells sequentially. Dependencies (`rasterio`, `folium`, `geopandas`, etc.) are installed in the first cell.<p>
 For running it on a binder machine in your web-browser, click this link:
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/copernicus-land/CLCplusBB/HEAD?labpath=landscape_fragmentation_with_CLCplusBB.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/copernicus-land/CLCplusBackbone_landscapefragm/HEAD?labpath=landscape_fragmentation_with_CLCplusBB.ipynb)
+
+Source repository: [clms-CLCplusBB](https://github.com/Argyle-Ross-GeoVille/clms-CLCplusBB).
